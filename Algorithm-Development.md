@@ -29,4 +29,4 @@ The differences you have observed may reflect real differences in disease occurr
 MENDS has several resources to help you take a systematic approach to developing and documenting a new algorithm: 
 1. Developing Electronic Health Record-Based Electronic Phenotypes for Chronic Disease Indicators ([concept brief](https://chronicdisease.org/wp-content/uploads/2025/07/MENDS-Developing-EHR-Based-Electronic-Phenotypes.pdf))
 2. MENDS Algorithm Development Worksheet ([pdf](https://github.com/user-attachments/files/21487733/MENDS.Algorithm.Development.Worksheet.Final.28.July.2025.pdf))
-3. MENDS Algorithm Worksheet Fillable Tables ([xlsx)](https://github.com/user-attachments/files/21487736/MENDS.Algorithm.Worksheet.Tables.Final.28.July.2025.xlsx))
+3. MENDS Algorithm Worksheet Fillable Tables ([xlsx](https://github.com/user-attachments/files/21487736/MENDS.Algorithm.Worksheet.Tables.Final.28.July.2025.xlsx))
