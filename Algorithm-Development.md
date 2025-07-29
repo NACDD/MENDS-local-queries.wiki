@@ -8,13 +8,13 @@ Electronic phenotype: An electronic phenotype operationalizes the case definitio
 
 [Use Case:](https://mihin.org/what-is-a-use-case/) A use case is a unique instance of sharing a specific type of information regarding patients and their health
 
-#Why would I need to develop an algorithm?
+# Why would I need to develop an algorithm?
 
 MENDS has several [validated chronic disease indicators](https://github.com/NACDD/MENDS-local-queries/wiki/Validated-Indicators), such as hypertension and diabetes prevalence. Development and validation of these indicators takes time, so we do not yet have indicators for all conditions that might be of interest to MENDS data users.
 
 If a condition of interest is not already established in MENDS as a validated indicator, you can work with your data contributor to develop your own algorithm to obtain local surveillance information about your condition of interest.
 
-#How do I develop an algorithm?
+# How do I develop an algorithm?
 
 Developing an algorithm starts with establishing a strong understanding of your surveillance purpose or “use case” and the type of information that healthcare providers use to directly or indirectly document the presence of the condition of interest in electronic health record (EHR) data. You can perform a literature review or talk to healthcare providers who are experts on the condition of interest to learn more about the types of information to look for in EHR data.
 
