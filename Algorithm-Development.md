@@ -1,6 +1,6 @@
 # Key Terms
 
-[Case definition:](https://ndc.services.cdc.gov/) A surveillance case definition is a set of uniform criteria used to define a disease for public health surveillance.
+[Case definition:](https://ndc.services.cdc.gov/){:target="_blank"} A surveillance case definition is a set of uniform criteria used to define a disease for public health surveillance.
 
 Electronic phenotype: An electronic phenotype operationalizes the case definition for extracting public health information from a specific data system.
 
