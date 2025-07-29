@@ -1,12 +1,12 @@
 # Key Terms
 
-[Case definition:](https://ndc.services.cdc.gov/) A surveillance case definition is a set of uniform criteria used to define a disease for public health surveillance.
+[Case definition](https://ndc.services.cdc.gov/): A surveillance case definition is a set of uniform criteria used to define a disease for public health surveillance.
 
 Electronic phenotype: An electronic phenotype operationalizes the case definition for extracting public health information from a specific data system.
 
-[Algorithm:](https://www.geeksforgeeks.org/introduction-to-algorithms/) An algorithm is set of analytical instructions or decision rules that include or exclude specific information or individuals. Note that “electronic phenotype” and “algorithm” are often used interchangeably in this context.
+[Algorithm](https://www.geeksforgeeks.org/introduction-to-algorithms/): An algorithm is set of analytical instructions or decision rules that include or exclude specific information or individuals. Note that “electronic phenotype” and “algorithm” are often used interchangeably in this context.
 
-[Use Case:](https://mihin.org/what-is-a-use-case/) A use case is a unique instance of sharing a specific type of information regarding patients and their health
+[Use Case](https://mihin.org/what-is-a-use-case/): A use case is a unique instance of sharing a specific type of information regarding patients and their health
 
 # Why would I need to develop an algorithm?
 
@@ -27,6 +27,6 @@ If your results are very different from estimates provided by other established 
 The differences you have observed may reflect real differences in disease occurrence in your surveillance population. Or you might find opportunities to improve your algorithm to capture more possible cases or to exclude patients who do not have the condition of interest.
 
 MENDS has several resources to help you take a systematic approach to developing and documenting a new algorithm: 
-1. Developing Electronic Health Record-Based Electronic Phenotypes for Chronic Disease Indicators [(concept brief)](https://chronicdisease.org/wp-content/uploads/2025/07/MENDS-Developing-EHR-Based-Electronic-Phenotypes.pdf)
-2. MENDS Algorithm Development Worksheet [(pdf)](https://github.com/user-attachments/files/21487733/MENDS.Algorithm.Development.Worksheet.Final.28.July.2025.pdf)
-3. MENDS Algorithm Worksheet Fillable Tables [(xlsx)](https://github.com/user-attachments/files/21487736/MENDS.Algorithm.Worksheet.Tables.Final.28.July.2025.xlsx)
+1. Developing Electronic Health Record-Based Electronic Phenotypes for Chronic Disease Indicators ([concept brief](https://chronicdisease.org/wp-content/uploads/2025/07/MENDS-Developing-EHR-Based-Electronic-Phenotypes.pdf))
+2. MENDS Algorithm Development Worksheet ([pdf](https://github.com/user-attachments/files/21487733/MENDS.Algorithm.Development.Worksheet.Final.28.July.2025.pdf))
+3. MENDS Algorithm Worksheet Fillable Tables ([xlsx)](https://github.com/user-attachments/files/21487736/MENDS.Algorithm.Worksheet.Tables.Final.28.July.2025.xlsx))
