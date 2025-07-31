@@ -6,7 +6,7 @@ Electronic phenotype: An electronic phenotype operationalizes the case definitio
 
 [Algorithm](https://www.geeksforgeeks.org/introduction-to-algorithms/): An algorithm is set of analytical instructions or decision rules that include or exclude specific information or individuals. Note that “electronic phenotype” and “algorithm” are often used interchangeably in this context.
 
-[Use Case](https://mihin.org/what-is-a-use-case/): A use case is a unique instance of sharing a specific type of information regarding patients and their health
+[Use case](https://mihin.org/what-is-a-use-case/): A use case is a unique instance of sharing a specific type of information regarding patients and their health
 
 # Why would I need to develop an algorithm?
 
