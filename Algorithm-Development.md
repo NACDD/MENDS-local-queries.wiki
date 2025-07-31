@@ -12,7 +12,7 @@ Electronic phenotype: An electronic phenotype operationalizes the case definitio
 
 MENDS has several [validated chronic disease indicators](https://github.com/NACDD/MENDS-local-queries/wiki/Validated-Indicators), such as hypertension and diabetes prevalence. Development and validation of these indicators takes time, so we do not yet have indicators for all conditions that might be of interest to MENDS data users.
 
-If a condition of interest is not already established in MENDS as a validated indicator, you can work with your data contributor to develop your own algorithm to obtain local surveillance information about your condition of interest.
+If a condition of interest is not already established in MENDS as a validated indicator, you can work with your data contributor to develop your own case definition and electronic phenotype (algorithm) to obtain local surveillance information about your condition of interest.
 
 # How do I develop an algorithm?
 
