@@ -23,6 +23,7 @@ In MENDS, data aggregation happens at two levels.
 <p align="center">
 <img width="1200" alt="IntroToMENDSDiagram" src="https://github.com/user-attachments/assets/59c701c7-8b9c-4090-afdb-c50addc6c33d" />
 </p>
+
 MENDS uses the [Electronic medical record Support for Public health](https://www.esphealth.org/) (ESP) software and data model to process EHR data into standardized tables and run disease detection algorithms to calculate public health metrics. 
 
 Specific applications of MENDS data for public health purposes might include monitoring disease trends, informing policy, planning programs, and evaluating outcomes.  
