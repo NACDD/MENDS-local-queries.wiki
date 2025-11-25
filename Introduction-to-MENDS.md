@@ -11,7 +11,7 @@
 In MENDS, data aggregation happens at two levels.  
 * MENDS data contributors aggregate EHR data from several healthcare systems or clinics into a single patient-level dataset.  
 
-* MENDS combines many patients records into aggregate surveillance measures for public health use by calculating counts, rates, or proportions to produce chronic disease indicators such as patient coverage (counts) by geographic areas or disease prevalence (proportion). 
+* MENDS combines many patients records into aggregate surveillance measures for public health use by calculating counts, rates, or proportions to produce chronic disease indicators such as patient coverage (counts) by geographic areas or disease prevalence (proportions). 
 
 # What is MENDS? 
 
