@@ -1,4 +1,7 @@
 [Aggregation](https://em360tech.com/tech-articles/what-data-aggregation-definition-benefits-examples): Data aggregation is “the process of collecting data from multiple sources and combining it into a single unified view.”
+In MENDS, data aggregation happens at two levels.  
+* MENDS data contributors aggregate EHR data from several healthcare systems or clinics into a single patient-level dataset.  
+* MENDS combines many patients records into aggregate surveillance measures for public health use by calculating counts, rates, or proportions to produce chronic disease indicators such as patient coverage (counts) by geographic areas or disease prevalence (proportions).
 
 [Algorithm](https://www.geeksforgeeks.org/introduction-to-algorithms/): An algorithm is set of analytical instructions or decision rules that include or exclude specific information or individuals. Note that “electronic phenotype” and “algorithm” are often used interchangeably in this context.
 
