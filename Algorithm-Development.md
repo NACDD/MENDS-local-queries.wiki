@@ -2,7 +2,7 @@
 
 [Case definition](https://ndc.services.cdc.gov/): A surveillance case definition is a set of uniform criteria used to define a disease for public health surveillance.
 
-[Electronic phenotype](https://pmc.ncbi.nlm.nih.gov/articles/PMC6583807/): An electronic phenotype operationalizes the case definition for extracting public health information from a specific data system.
+[Electronic phenotype](https://pmc.ncbi.nlm.nih.gov/articles/PMC6583807/): An electronic phenotype operationalizes the case definition for extracting public health information from a specific data system by identifying patients with certain characteristics of interest (either exposures or outcomes).
 
 [Algorithm](https://www.geeksforgeeks.org/introduction-to-algorithms/): An algorithm is set of analytical instructions or decision rules that include or exclude specific information or individuals. Note that “electronic phenotype” and “algorithm” are often used interchangeably in this context.
 
