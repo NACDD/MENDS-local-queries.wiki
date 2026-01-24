@@ -8,7 +8,7 @@ If you are new to MENDS, the recommended learning sequence for new users is:
 
 [Validated Indicators](https://github.com/NACDD/MENDS-local-queries/wiki/Validated-Indicators)
 
-[Demographic Variables](https://github.com/NACDD/MENDS-local-queries/wiki/Demographic-Variables)
+[Demographic Groups](https://github.com/NACDD/MENDS-local-queries/wiki/Demographic-Groups)
 
 [Timeseries Data](https://github.com/NACDD/MENDS-local-queries/wiki/Timeseries-Data)
 
