@@ -11,9 +11,23 @@ In MENDS, data aggregation happens at two levels.
 
 [Data model](https://www.gooddata.com/blog/what-a-data-model/): A data model is “an abstract representation of data structures that are used to organize and manage data in a database or information system.” Data models define the relationships between pieces of information and provide a standardized framework for organizing, storing, and retrieving those pieces of information.
 
+[Demographics](https://leadershipdevelopment.extension.wisc.edu/articles/what-you-can-learn-about-your-community-from-demographics/): Demographics refer to information that can be used to group people for analysis based on individual characteristics that might affect risk behaviors, exposures, or health outcomes.
+
+[Disaggregation](https://www.prb.org/articles/building-up-communities-by-breaking-down-data/): The analytical process of breaking health metrics down by demographic groups like age, sex, or race and ethnicity to better understand differences in health conditions and identify opportunities for public health interventions.
+
 [Electronic health record](https://www.cms.gov/priorities/key-initiatives/e-health/records): An electronic health record (EHR) is an electronic version of a patient’s medical history that is maintained by a healthcare provider to document the patient’s medical conditions, visits, and care received. 
 
 [Electronic phenotype](https://pmc.ncbi.nlm.nih.gov/articles/PMC6583807/): An electronic phenotype operationalizes the case definition for extracting public health information from a specific data system by identifying patients with certain characteristics of interest (either exposures or outcomes).
+
+[Recoding](https://the.datastory.guide/hc/en-us/articles/4574203854991-Recoding): Replacing some of the existing data field values with new values to standardize the information for data analysis.
+
+Recoding may be necessary to:
+
+1. Correct problems in the data, such as the same information being coded in different ways across healthcare systems that contribute to a data system,
+2. Aggregate continuous or several categorical values into a larger grouping of interest, such as creating age groups from patient ages to simplify analysis, or
+3. Combine groupings of two different fields to match external data sources, such as combining race and ethnicity to produce race-ethnicity groupings to align with census tables.
+
+[Representativeness](https://bmjmedicine.bmj.com/content/2/1/e000399): In medical or population health studies, representativeness is the degree to which the sample population being studied will produce estimates that reflect the intended population. In practice, it means that the distribution of age, sex, race, and other characteristics in the sample reflect the underlying population the patients come from.
 
 [Use case](https://mihin.org/what-is-a-use-case/): A use case is a unique instance of sharing a specific type of information regarding patients and their health
 
