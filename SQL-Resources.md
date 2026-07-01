@@ -2,7 +2,7 @@ _Updated: July 1, 2026_
 # Key Terms
 [SQL (Structured Query Language)](https://www.geeksforgeeks.org/sql/what-is-sql/): a domain-specific, standardized programming language used to interact with relational database management systems, such as PostgreSQL or SQL Server. A relational database has data structured in rows and columns stored in several tables that are linked together through shared identification fields, or keys. 
 
-SQL has several different dialects that are unique to specific relational database management systems, including postgreSQL and SQL Server T-SQL. These dialects are largely the same but will have sometimes vary in their syntax for specific functions.
+SQL has several different dialects that are unique to specific relational database management systems, including postgreSQL and SQL Server T-SQL. These dialects are largely the same as standard (ANSI) SQL, but do sometimes vary in their syntax for specific functions.
 
 # SQL Use in MENDS Custom Queries
 MENDS data users can run custom queries using structured query language (SQL). Most MENDS partner sites use PostgreSQL, and one uses T-SQL. All sites can run standard ANSI-SQL syntax.
