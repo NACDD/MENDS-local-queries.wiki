@@ -1,3 +1,5 @@
+_Updated: July 1, 2026_
+
 # Welcome to the MENDS-local-queries Wiki!
 
 This Wiki provides information to support data users with developing custom queries in the Multi-State EHR-Based Network for Disease Surveillance ([MENDS](https://chronicdisease.org/cphl/technical-assistance-hub/data-modernization/mends/)).
