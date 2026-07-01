@@ -21,6 +21,12 @@ In MENDS, data aggregation happens at two levels.
 
 [Electronic phenotype](https://pmc.ncbi.nlm.nih.gov/articles/PMC6583807/): An electronic phenotype operationalizes the case definition for extracting public health information from a specific data system by identifying patients with certain characteristics of interest (either exposures or outcomes).
 
+[Incidence](https://www.cdc.gov/nchs/hus/sources-definitions/incidence.htm): The number of cases of disease having their onset during a specific period. This measure is often expressed as a rate (for example, the incidence of measles per 1,000 children aged 5–15 years during a specified year). Incidence is rarely used in electronic health record (EHR)-based chronic disease surveillance because the true date of disease onset is often unknown, and diagnosis date may reflect documentation timing rather than incident disease.
+
+[Indicator](https://www.sciencedirect.com/science/article/abs/pii/S0033350605000053?via%3Dihub): A public health indicator is a standardized measure used to track and monitor a health condition or behavioral risk factor. 
+
+[Validation](https://builtin.com/data-science/data-validation): Validation is the process of verifying data quality and the reliability and usefulness of measures calculated from the data. 
+
 [Recoding](https://the.datastory.guide/hc/en-us/articles/4574203854991-Recoding): Replacing some of the existing data field values with new values to standardize the information for data analysis.
 
 Recoding may be necessary to:
@@ -35,4 +41,6 @@ Recoding may be necessary to:
 
 SQL has several different dialects that are unique to specific relational database management systems, including postgreSQL and SQL Server T-SQL. These dialects are largely the same as standard (ANSI) SQL but do sometimes vary in their syntax for specific functions.
 
-[Use case](https://mihin.org/what-is-a-use-case/): A use case is a unique instance of sharing a specific type of information regarding patients and their health
+[Use case](https://mihin.org/what-is-a-use-case/): A use case is a unique instance of sharing a specific type of information regarding patients and their health.
+
+[Prevalence](https://www.cdc.gov/nchs/hus/sources-definitions/prevalence.htm): The number of cases of a disease, number of infected people, or number of people with another attribute present during a specific period. This measure is often expressed as a [period prevalence](https://www.nimh.nih.gov/health/statistics/what-is-prevalence) (for example, the prevalence of diabetes per 1,000 people during a specified year). 
