@@ -17,7 +17,7 @@ Recoding may be necessary to:
 
 By their nature, electronic health record (EHR) data are a convenience sample of people who use healthcare. Since access to and use of healthcare services varies among people with different backgrounds, it is important to consider representativeness of the patient sample when using EHR data to public health surveillance.  
 
-MENDS reviews patient coverage (that is, patient counts at each geographic level) and representativeness annually and provides data contributors and users with a summary report for awareness of overall characteristics of the MENDS dataset compared to the U.S. Census. The national MENDS dataset generally matches the census age and ethnicity percentages (see below).  
+MENDS reviews patient coverage (that is, counts of patients who are receiving medical care at each geographic level) and representativeness annually and provides data contributors and users with a summary report for awareness of overall characteristics of the MENDS dataset compared to the U.S. Census. The national MENDS dataset generally matches the census age and ethnicity percentages.  
 
 MENDS data slightly oversample women and include a higher proportion of White and Black patients and lower proportion of other racial groups compared to the census. Some of this deviation from census expectations may be due to regional differences in population demographics, since MENDS does not have even coverage in all states. These differences may also reflect underlying variation in healthcare access and use in the contributing healthcare systems. 
 
