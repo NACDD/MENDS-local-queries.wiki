@@ -44,3 +44,6 @@ SQL has several different dialects that are unique to specific relational databa
 [Use case](https://mihin.org/what-is-a-use-case/): A use case is a unique instance of sharing a specific type of information regarding patients and their health.
 
 [Validation](https://builtin.com/data-science/data-validation): Validation is the process of verifying data quality and the reliability and usefulness of measures calculated from the data.
+* [Internal validation](https://www.cdc.gov/pcd/issues/2024/23_0409.htm) involves checking characteristics like data types, ranges, and consistency and comparing outputs of algorithms that assign specific conditions or risk factors with actual patient records to verify that the algorithms are classifying patients accurately. Internal validation helps ensure that the data are high quality and can provide correct measures. 
+
+* [External validation](https://link.springer.com/article/10.1186/s12889-025-21633-7) involves comparing measures obtained from EHR data to another established data source, such as a population survey or completed research study, to assess whether the EHR-derived estimates are similar in size and provide analogous geographic and demographic patterns. External validation provides context to the measures to guide interpretation and use of the new EHR-based measures.
