@@ -18,7 +18,7 @@ If you are new to MENDS, the recommended learning sequence for new users is:
 
 [_Geographic Units_](https://github.com/NACDD/MENDS-local-queries/wiki/Geographic-Units) _(coming soon)_
 
-[Timeseries Data](https://github.com/NACDD/MENDS-local-queries/wiki/Timeseries-Data)
+[_Timeseries Data_](https://github.com/NACDD/MENDS-local-queries/wiki/Timeseries-Data) _(coming soon)_
 
 [Algorithm Development](https://github.com/NACDD/MENDS-local-queries/wiki/Algorithm-Development)
 
