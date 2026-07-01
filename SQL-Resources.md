@@ -1,4 +1,3 @@
-# SQL Resources
 _Updated: July 1, 2026_
 
 MENDS data users can run custom queries using structured query language (SQL). Most MENDS partner sites use PostgreSQL, and one uses T-SQL. All sites can run standard ANSI-SQL syntax.
@@ -9,7 +8,7 @@ Inclusion on this list is not an endorsement of the training quality or effectiv
 
 Have you taken SQL training or know of SQL resources that you think would be useful to others? If so, please contact us at [mends@chronicdisease.org](mailto:mends@chronicdisease.org) with the details, so we can consider adding to this resource list.
 
-## Certificates, Courses, and Bootcamps (Public Health/Healthcare Focused)
+# Certificates, Courses, and Bootcamps (Public Health/Healthcare Focused)
 | **Field** | **Description** |
 |-----------|------------------|
 | **Resource** | **[SQL Bootcamp—Columbia University Mailman School of Public Health](https://www.publichealth.columbia.edu/academics/non-degree-special-programs/professional-non-degree-programs/skills-health-research-professionals-sharp-training/trainings/sql)**|
@@ -30,7 +29,7 @@ Have you taken SQL training or know of SQL resources that you think would be use
 | **Time Required** | 1–2 months |
 | **Format(s)** | On-demand, self‑paced, online short course |
 
-## Online Learning Platforms (Public Health/Healthcare Focused)
+# Online Learning Platforms (Public Health/Healthcare Focused)
 | **Field** | **Description** |
 |-----------|------------------|
 | **Resource** | **[SQL for Healthcare (Learning Track) — LearnSQL.com](https://learnsql.com/track/sql-for-healthcare/)** |
@@ -57,7 +56,7 @@ Have you taken SQL training or know of SQL resources that you think would be use
 | **Time Required** | 11.5 hours |
 | **Format(s)** | On‑demand, self‑paced, online |
 
-## General SQL Courses, Tutorials, and Bootcamps
+# General SQL Courses, Tutorials, and Bootcamps
 | **Provider** | **Program** | **Cost** | **Time Required** | **Format(s)** |
 |--------------|-------------|----------|--------------------|----------------|
 | Coursera (UC Davis) | [Learn SQL Basics for Data Science Specialization](https://www.coursera.org/specializations/learn-sql-basics-data-science) | $399/yr (Coursera Plus subscription) | 2 months (3 course series) | On-Demand, Self-Paced, Online |
