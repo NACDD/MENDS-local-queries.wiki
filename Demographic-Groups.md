@@ -23,16 +23,16 @@ MENDS data slightly oversample women and include a higher proportion of White an
 
 ## Comparison of MENDS (2024) to the U.S. Census (2023)
 ### By age:
-<img width=50% height=50% alt="Age" src="https://github.com/user-attachments/assets/fa90b733-44bd-4c16-97d2-6ead979ced46" />
+<img width=75% height=75% alt="Age" src="https://github.com/user-attachments/assets/aaf207f7-eba7-4a4d-a65a-aea3802e03a4" />
 
 ### By sex:
-<img width=50% height=50% alt="By Sex" src="https://github.com/user-attachments/assets/81f3685c-7174-4d28-bfe8-8746bac6ecf6" />
+<img width=75% height=75% alt="Sex" src="https://github.com/user-attachments/assets/bd911b43-d042-44d9-9b43-3d31b22b30f0" />
 
 ### By race:
-<img width=50% height=50% alt="Race" src="https://github.com/user-attachments/assets/dc5af72d-d407-44fe-a348-bc151ef380dc" />
+<img width=75% height=75% alt="Race" src="https://github.com/user-attachments/assets/baa10f90-8ae2-47b0-a484-0ca61ce7ac14" />
 
 ### By ethnicity:
-<img width=50% height=50% alt="Ethnicity" src="https://github.com/user-attachments/assets/47210344-544a-4c74-a065-60f1d46b0f68" />
+<img width=75% height=75% alt="Ethnicity" src="https://github.com/user-attachments/assets/45649412-f96b-4ecf-8c2f-e82916c18c26" />
 
 For custom queries at the state and local levels, MENDS encourages data users to assess patient counts and characteristics within their geographic areas of interest against [available census information](https://data.census.gov/) as part of routine data review and analysis. Reviewing patient counts and demographic profiles can help data users assess the reliability and potential generalizability of chronic disease estimates obtained from MENDS data.  
 
