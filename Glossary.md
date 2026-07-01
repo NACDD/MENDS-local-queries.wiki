@@ -25,7 +25,7 @@ In MENDS, data aggregation happens at two levels.
 
 [Indicator](https://www.sciencedirect.com/science/article/abs/pii/S0033350605000053?via%3Dihub): A public health indicator is a standardized measure used to track and monitor a health condition or behavioral risk factor.  
 
-[Prevalence](https://www.cdc.gov/nchs/hus/sources-definitions/prevalence.htm): The number of cases of a disease, number of infected people, or number of people with another attribute present during a specific period. This measure is often expressed as a [period prevalence](https://www.nimh.nih.gov/health/statistics/what-is-prevalence) (for example, the prevalence of diabetes per 100,000 people during a specified year). 
+[Prevalence](https://www.cdc.gov/nchs/hus/sources-definitions/prevalence.htm): The number of cases of a disease, number of infected people, or number of people with another attribute present during a specific period. This measure is often expressed as a [period prevalence](https://www.nimh.nih.gov/health/statistics/what-is-prevalence) (for example, the prevalence of diabetes per 1,000 people during a specified year). 
 
 [Recoding](https://the.datastory.guide/hc/en-us/articles/4574203854991-Recoding): Replacing some of the existing data field values with new values to standardize the information for data analysis.
 
