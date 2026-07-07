@@ -66,9 +66,9 @@ Have you taken SQL training or know of SQL resources that you think would be use
 |--------------|-------------|----------|--------------------|----------------|
 | Coursera (UC Davis) | [Learn SQL Basics for Data Science Specialization](https://www.coursera.org/specializations/learn-sql-basics-data-science) | $399/yr (Coursera Plus subscription) | 2 months (3 course series) | On-Demand, Self-Paced, Online |
 | Dataquest | [Learn SQL Skills for Data Analysis](https://www.dataquest.io/path/sql-skills/) | $49/month or $588/yr | 2 months | On-Demand, Self-Paced, Online |
-| Developer Bootcamp | [SQL Programmer Bootcamp] (https://www.developer-bootcamp.com/sql-programmer.htm) | $895 | 21 hours | Instructor Facilitated; On-Demand, Self-Paced, Online |
+| Developer Bootcamp | [SQL Programmer Bootcamp](https://www.developer-bootcamp.com/sql-programmer.htm) | $895 | 21 hours | Instructor Facilitated; On-Demand, Self-Paced, Online |
 | ed2go.com | [SQL Series (Intro + Intermediate)](https://www.ed2go.com/IHCLearning/online-courses/sql-series/) | $524 | 96 hours total for two courses | Instructor Moderated; Online |
-| Harvard University (edX) | [CS50's Introduction to Databases with SQL] (https://pll.harvard.edu/course/cs50s-introduction-databases-sql) | Free for auditors; can pay for certificate | 7 weeks, 6–12 hours per week | On-Demand, Self-Paced, Online |
+| Harvard University (edX) | [CS50's Introduction to Databases with SQL](https://pll.harvard.edu/course/cs50s-introduction-databases-sql) | Free for auditors; can pay for certificate | 7 weeks, 6–12 hours per week | On-Demand, Self-Paced, Online |
 | LearnSQL.com | [SQL From A To Z](https://learnsql.com/track/sql-from-a-to-z/) | $273 for the full course track of 7 courses | 91 hours for 7 courses | On-Demand, Self-Paced, Online |
 | Noble Desktop | [SQL Bootcamp (PostgreSQL)](https://www.nobledesktop.com/classes/sql-bootcamp) | $975 | 18 hours | Live Online or Self-Paced |
 | Udemy | [The Complete SQL Bootcamp: Go from Zero to Hero](https://www.udemy.com/course/the-complete-sql-bootcamp/) | $11.29/month subscription or $159 for individual course | 9 hours | On‑Demand, Self-Paced, Online |
@@ -76,4 +76,3 @@ Have you taken SQL training or know of SQL resources that you think would be use
 | W3Schools | [SQL Tutorial](https://www.w3schools.com/sql/) | Free | N/A | Online tutorial |
 | ThoughtSpot | [SQL Tutorial for Data Analysis: Beginner SQL Guide (2026)](https://www.thoughtspot.com/sql-tutorial/introduction-to-sql) | Free | N/A | Online tutorial |
 | University of Missouri-St. Louis (UMSL) | [SQL Fundamental Database Querying Skills Certificate](https://workforce.umsl.edu/public/category/courseCategoryCertificateProfile.do?method=load&certificateId=1248465) | $2,000 (4 courses at $500 each) | 26 contact hours | Live Online |
-
