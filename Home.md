@@ -10,7 +10,7 @@ If you are new to MENDS, the recommended learning sequence for new users is:
 
 [SQL Resources (optional)](https://github.com/NACDD/MENDS-local-queries/wiki/SQL-Resources)
 
-[_Validated Indicators_](https://github.com/NACDD/MENDS-local-queries/wiki/Validated-Indicators) _(coming soon)_
+[Validated Indicators](https://github.com/NACDD/MENDS-local-queries/wiki/Validated-Indicators)
 
 [_Denominator Counts_](https://github.com/NACDD/MENDS-local-queries/wiki/Denominator-Counts) _(coming soon)_
 
