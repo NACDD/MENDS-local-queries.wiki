@@ -48,9 +48,13 @@ The [MENDS Local Queries GitHub](https://github.com/NACDD/MENDS-local-queries) i
 
 # Can the public access MENDS data? 
 
-The public can access data products derived from MENDS, such as publications [in journals](https://chronicdisease.org/cphl/technical-assistance-hub/data-modernization/mends/presentations-and-publications/) and resources on the [MENDS website](https://chronicdisease.org/cphl/technical-assistance-hub/data-modernization/mends/project-resources/) and affiliated GitHub sites. MENDS is also developing a public-facing dashboard that will soon display several weighted and modeled chronic disease indicators. Stay tuned for more information on this dashboard  when it becomes available. 
+Direct access to MENDS data using RiskScape and custom query tools is limited to authorized data users. 
 
-Direct access to MENDS data, including RiskScape and custom query tools, is limited to authorized data users. 
+However, the public can access data products derived from MENDS, such as publications [in journals](https://chronicdisease.org/cphl/technical-assistance-hub/data-modernization/mends/presentations-and-publications/) and resources on the [MENDS website](https://chronicdisease.org/cphl/technical-assistance-hub/data-modernization/mends/project-resources/) and affiliated GitHub sites. MENDS is also developing a public-facing dashboard that will soon display several weighted and modeled chronic disease indicators.
+
+As of June 2026, the public can also access MENDS data using the MENDS Chronic Disease Data Dashboard. This dashboard presents weighted and modeled estimates from alongside supplementary community characteristics including sociodemographic variables. 
+
+View the dashboard to explore the data at national, state, and local levels here: [https://mendsdata.org/](https://mendsdata.org/).
 
 # How can I contact MENDS? 
 
