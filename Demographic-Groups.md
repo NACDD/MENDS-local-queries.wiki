@@ -71,4 +71,4 @@ Age values are stored numerically and need to be grouped for aggregate analysis.
 
 Categorical demographic fields can be accessed directly from their source tables to obtain or manually recode the raw values. These can also be joined to other tables to recode based on standardized categories. 
 
-Example queries will be added in the future to support users with development of custom queries.
+Example queries will be added in the future to support users with the development of custom queries.
