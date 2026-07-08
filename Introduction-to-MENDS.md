@@ -54,7 +54,7 @@ Direct access to MENDS data using RiskScape and custom query tools is limited to
 
 However, the public can access data products derived from MENDS, such as publications [in journals](https://chronicdisease.org/cphl/technical-assistance-hub/data-modernization/mends/presentations-and-publications/) and resources on the [MENDS website](https://chronicdisease.org/cphl/technical-assistance-hub/data-modernization/mends/project-resources/) and affiliated GitHub sites. 
 
-MENDS has also been developing a public-facing dashboard to display several weighted and modeled chronic disease indicators for public access. As of June 2026, the public can access MENDS hypertension data using the MENDS Chronic Disease Data Dashboard. This dashboard presents weighted and modeled hypertension prevalence and control estimates from alongside supplementary community characteristics including sociodemographic variables.
+MENDS has also been developing a public-facing dashboard to display several weighted and modeled chronic disease indicators for public access. As of June 2026, the public can access MENDS hypertension data using the MENDS Chronic Disease Data Dashboard. This dashboard presents weighted and modeled hypertension prevalence and control estimates alongside supplementary community characteristics including sociodemographic variables.
 
 View the dashboard to explore the data at national, state, and local levels here: [https://mendsdata.org/](https://mendsdata.org/). Additional indicators will be added in the near future.
 
