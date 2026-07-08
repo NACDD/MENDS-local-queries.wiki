@@ -1,3 +1,5 @@
+_Updated: July 7, 2026_
+
 # Key Terms 
 
 [Electronic health record](https://www.cms.gov/priorities/key-initiatives/e-health/records): An electronic health record (EHR) is an electronic version of a patient’s medical history that is maintained by a healthcare provider to document the patient’s medical conditions, visits, and care received. 
